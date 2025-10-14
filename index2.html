@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entesk - A Place for Your Business</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #0f0937;
+      --secondary-color: #f0f8f5;
+      --accent-color: #cfe3dd;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: var(--secondary-color);
+      padding: 100px 0;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .hero .btn-primary {
+      background-color: var(--primary-color);
+      border: none;
+      padding: 10px 30px;
+      border-radius: 8px;
+    }
+
+    /* Logos */
+    .logos img {
+      max-width: 100px;
+      opacity: 0.6;
+      transition: opacity 0.3s;
+    }
+
+    .logos img:hover {
+      opacity: 1;
+    }
+
+    /* Feature Sections */
+    .feature {
+      padding: 80px 0;
+    }
+
+    .feature h3 {
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .feature p {
+      color: #555;
+    }
+
+    .feature img {
+      width: 100%;
+      border-radius: 10px;
+      background-color: var(--accent-color);
+      padding: 10px;
+    }
+
+    /* Blog Section */
+    .blog {
+      background-color: var(--primary-color);
+      color: #fff;
+      padding: 80px 0;
+    }
+
+    .blog h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-weight: 700;
+    }
+
+    .blog-card {
+      background: #fff;
+      color: #000;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .blog-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    /* Reviews */
+    .reviews {
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .review-card {
+      background: #f9f9f9;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+      margin: 10px;
+    }
+
+    /* Integrations */
+    .integrations {
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .integrations img {
+      width: 50px;
+      margin: 10px;
+      opacity: 0.7;
+      transition: opacity 0.3s;
+    }
+
+    .integrations img:hover {
+      opacity: 1;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--primary-color);
+      color: #fff;
+      padding: 60px 0 30px;
+    }
+
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #fff;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.2);
+      margin-top: 20px;
+      padding-top: 10px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <h1>A place for your business</h1>
+      <p>Build, scale and secure your business with Entesk.</p>
+      <a href="#" class="btn btn-primary">Try for free</a>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="logos py-5 text-center">
+    <div class="container">
+      <p class="text-muted mb-4">Trusted by 10,000+ companies of all sizes</p>
+      <div class="d-flex justify-content-center gap-5 flex-wrap">
+        <img src="https://via.placeholder.com/100x50?text=Logo" alt="Logo">
+        <img src="https://via.placeholder.com/100x50?text=Logo" alt="Logo">
+        <img src="https://via.placeholder.com/100x50?text=Logo" alt="Logo">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="feature">
+    <div class="container">
+      <div class="row align-items-center mb-5">
+        <div class="col-md-6">
+          <img src="https://via.placeholder.com/500x300" alt="">
+        </div>
+        <div class="col-md-6">
+          <h3>Simple and super easy to use</h3>
+          <p>Manage your business with a set of tools designed to make your workflow smooth and efficient.</p>
+          <a href="#" class="btn btn-dark">Learn more</a>
+        </div>
+      </div>
+
+      <div class="row align-items-center flex-row-reverse mb-5">
+        <div class="col-md-6">
+          <img src="https://via.placeholder.com/500x300" alt="">
+        </div>
+        <div class="col-md-6">
+          <h3>Simplicity is the key</h3>
+          <p>Our interface is intuitive and straightforward, so you can focus on what matters most – your success.</p>
+          <a href="#" class="btn btn-dark">Learn more</a>
+        </div>
+      </div>
+
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="https://via.placeholder.com/500x300" alt="">
+        </div>
+        <div class="col-md-6">
+          <h3>We have solutions for everyone</h3>
+          <p>Whether you're a freelancer, startup, or enterprise, we’ve got tools tailored to your needs.</p>
+          <a href="#" class="btn btn-dark">Learn more</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="blog">
+    <div class="container">
+      <h2>Check out our blog</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="blog-card">
+            <img src="https://via.placeholder.com/400x200" alt="">
+            <div class="p-3">
+              <h5>How to Work Remotely</h5>
+              <p class="small text-muted">Michael Lee | 5 min read</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="blog-card">
+            <img src="https://via.placeholder.com/400x200" alt="">
+            <div class="p-3">
+              <h5>Innovation Time</h5>
+              <p class="small text-muted">Harriet Brown | 6 min read</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="#" class="btn btn-light text-dark">Sign up for free</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews">
+    <div class="container">
+      <h2 class="mb-4">Reviews from our users</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-4">
+          <div class="review-card">
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>"Entesk changed how I manage my projects — absolutely love it!"</p>
+            <strong>- Anna, CEO</strong>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="review-card">
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>"Intuitive design, great support, and constant updates!"</p>
+            <strong>- David, Freelancer</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTEGRATIONS -->
+  <section class="integrations">
+    <div class="container">
+      <h2>Connect the apps you use every day</h2>
+      <p class="text-muted mb-4">Seamlessly integrate with popular tools and platforms</p>
+      <div>
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/google.svg" alt="Google">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/slack.svg" alt="Slack">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/github.svg" alt="GitHub">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/trello.svg" alt="Trello">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/zoom.svg" alt="Zoom">
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3">
+          <h5>Company</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5>Product</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5>Legal</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5>Support</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom mt-4">
+        © 2025 Entesk. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

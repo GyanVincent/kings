@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Entesk — Experience the Best</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --purple: #5A3EA6;         /* main purple used in image */
+      --deep-navy: #0b0a2a;     /* very dark navy for CTAs */
+      --mint: #e9f7f4;          /* soft mint background */
+      --soft: #f6f5fb;          /* page soft background */
+      --muted: #6b6b7a;
+      --btn-radius: 999px;
+    }
+
+    body{
+      font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color: #111;
+      background: white;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    /* ---------- Header ---------- */
+    .site-brand{
+      font-weight:700;
+      letter-spacing:.2px;
+    }
+
+    .hero{
+      background: var(--mint);
+      padding: 5.5rem 0 4rem;
+      text-align: left;
+    }
+    .hero .eyebrow{
+      color: var(--muted);
+      font-size: .85rem;
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      font-weight:600;
+    }
+    .hero h1{
+      font-size: 2.5rem;
+      font-weight:700;
+      margin-top:.4rem;
+    }
+    .hero p.lead{
+      color: var(--muted);
+      margin-top:.75rem;
+      max-width: 54ch;
+    }
+    .btn-primary-ghost{
+      background: transparent;
+      color: var(--deep-navy);
+      border: 2px solid var(--deep-navy);
+      border-radius: 28px;
+      padding: .55rem 1.15rem;
+    }
+    .btn-primary-solid{
+      background: var(--deep-navy);
+      color: #fff;
+      border-radius: 28px;
+      padding: .55rem 1.25rem;
+      border: none;
+    }
+
+    /* ---------- Feature cards (simple mock illustration rows) ---------- */
+    .feature-row{
+      padding: 4.5rem 0;
+    }
+    .feature-illustration{
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(15,12,40,0.06);
+      padding: 1.25rem;
+      min-height: 250px;
+    }
+    .mock-window{
+      background: linear-gradient(180deg,#f8f7fb, #fff);
+      border-radius: 10px;
+      padding: 16px;
+      height: 180px;
+    }
+    .mock-col{
+      background: linear-gradient(180deg,#faf0ea,#fff6f4);
+      height: 100%;
+      border-radius:8px;
+    }
+
+    /* ---------- Purple CTA: "Experience the best" ---------- */
+    .purple-cta{
+      background: var(--purple);
+      color: #fff;
+      padding: 4.25rem 0 2.5rem;
+      text-align:center;
+    }
+    .purple-cta .eyebrow{
+      color: rgba(255,255,255,0.85);
+      font-size:.85rem;
+      text-transform:uppercase;
+      letter-spacing:.18em;
+      font-weight:600;
+    }
+    .purple-cta h2{
+      font-weight:700;
+      font-size:1.9rem;
+      margin-top:.6rem;
+    }
+    .purple-cta p{
+      max-width:56ch;
+      margin: .8rem auto 1.2rem;
+      color: rgba(255,255,255,0.9);
+    }
+    .purple-cta .btn{
+      border-radius: 999px;
+      padding: .65rem 1.25rem;
+      box-shadow: 0 6px 18px rgba(15,12,40,0.25);
+    }
+
+    /* Illustration panel under purple */
+    .illustration-panel{
+      background: #fff;
+      padding: 3.5rem 1.5rem;
+      border-bottom: 1px solid #f1eef9;
+    }
+    .illu-window{
+      width: 100%;
+      max-width: 940px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 10px;
+      border: 1px solid rgba(15,12,40,0.04);
+      padding: 26px;
+      box-shadow: 0 12px 40px rgba(9,7,32,0.06);
+    }
+
+    /* ---------- Connect apps section ---------- */
+    .connect-section{
+      padding: 3.5rem 0 4rem;
+      display:flex;
+      align-items:center;
+      gap: 1.5rem;
+      flex-wrap:wrap;
+    }
+    .connect-left{
+      flex: 1 1 360px;
+    }
+    .connect-right{
+      flex: 1 1 360px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .integration-grid{
+      width:100%;
+      max-width:400px;
+      display:grid;
+      grid-template-columns:repeat(3, 72px);
+      grid-auto-rows:72px;
+      gap: 18px;
+      justify-content:center;
+    }
+    .integr-icon{
+      width:72px;
+      height:72px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:#fff;
+      box-shadow: 0 8px 22px rgba(15,12,40,0.06);
+      border: 1px solid rgba(11,10,40,0.03);
+    }
+    .integr-icon img{
+      width:36px;
+      height:36px;
+      object-fit:contain;
+      filter: none;
+    }
+
+    /* ---------- Dark CTA strip "Try it for free" ---------- */
+    .dark-strip{
+      background: var(--deep-navy);
+      color: #fff;
+      padding: 3.25rem 0;
+      text-align:center;
+    }
+    .dark-strip p.lead{ color: rgba(255,255,255,0.85); }
+    .dark-strip .btn-outline{
+      border-radius: 999px;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: transparent;
+      padding: .55rem 1.1rem;
+    }
+    .dark-strip .btn-solid{
+      border-radius: 999px;
+      background: #fff;
+      color: var(--deep-navy);
+      border: none;
+      padding: .55rem 1.1rem;
+    }
+
+    /* ---------- Footer ---------- */
+    footer.site-footer{
+      padding: 3.5rem 0 2rem;
+      background: #fff;
+      border-top: 1px solid #eeeaf6;
+    }
+    .footer-brand{
+      font-weight:700;
+    }
+    .footer-links a{ color: #34343f; text-decoration:none; }
+    .footer-links a:hover{ text-decoration:underline; }
+
+    /* Small devices adjustments */
+    @media (max-width: 768px){
+      .hero h1{ font-size: 1.9rem; }
+      .purple-cta h2{ font-size: 1.4rem; }
+      .integration-grid{ grid-template-columns:repeat(3, 62px); grid-auto-rows:62px; gap:12px; }
+      .integr-icon{ width:62px; height:62px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-transparent px-3 py-3">
+    <div class="container">
+      <a class="navbar-brand site-brand" href="#">Entesk</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav align-items-center">
+          <li class="nav-item"><a class="nav-link text-dark" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="#blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="#integrations">Integrations</a></li>
+          <li class="nav-item ps-3"><button class="btn btn-primary-ghost" data-bs-toggle="modal" data-bs-target="#signupModal">Sign up</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="eyebrow">A place for your business</div>
+          <h1>Build, share and scale your business workflows</h1>
+          <p class="lead">Manage tasks, collaborate with your team, and connect the tools you already use — all from one clean dashboard.</p>
+          <div class="d-flex gap-3 mt-3">
+            <button class="btn btn-primary-solid" data-bs-toggle="modal" data-bs-target="#signupModal">Try for free</button>
+            <a href="#features" class="btn btn-primary-ghost">Learn more</a>
+          </div>
+        </div>
+
+        <div class="col-lg-6 d-none d-lg-block">
+          <div class="feature-illustration ms-auto" style="max-width:520px;">
+            <div class="mock-window d-flex gap-3">
+              <div style="width: 14%; background: linear-gradient(180deg,#dfe9f9,#eef4ff); border-radius:8px;"></div>
+              <div style="flex:1;">
+                <div style="height:18px; width:40%; background:#e2e6f6; border-radius:6px;"></div>
+                <div style="height:12px; width:70%; background:#f1f3f8; border-radius:6px; margin-top:10px"></div>
+                <div style="height:120px; margin-top:12px; border-radius:8px; background:linear-gradient(180deg,#fff4f0,#fff);"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SIMPLE FEATURES (brief) -->
+  <section id="features" class="container feature-row">
+    <div class="row gy-4">
+      <div class="col-md-4">
+        <div class="p-3 border rounded-3 h-100">
+          <h5 class="mb-2">Simple & Easy</h5>
+          <p class="small text-muted">A friendly UI that helps you get started quickly without training.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 border rounded-3 h-100">
+          <h5 class="mb-2">Powerful Integrations</h5>
+          <p class="small text-muted">Connect the tools you already use — Slack, Google Drive, Zoom and more.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 border rounded-3 h-100">
+          <h5 class="mb-2">Trusted & Secure</h5>
+          <p class="small text-muted">Enterprise-ready security and permissions to protect your data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG / ARTICLES PREVIEW -->
+  <section id="blog" class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <div>
+        <div class="eyebrow">Check out our blog</div>
+        <h3 style="margin-top:.35rem;">Articles & insights</h3>
+      </div>
+      <div><a class="btn btn-primary-ghost" href="#">View all</a></div>
+    </div>
+
+    <div class="row g-3">
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="emaIcon-192.png" class="card-img-top" alt="Blog1">
+          <div class="card-body">
+            <h6 class="card-title">How to work remotely</h6>
+            <p class="card-text small text-muted">Tips to stay productive and connected.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="emaIcon-192.png" class="card-img-top" alt="Blog2">
+          <div class="card-body">
+            <h6 class="card-title">Innovation time</h6>
+            <p class="card-text small text-muted">How small experiments lead to big wins.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="emaIcon-192.png" class="card-img-top" alt="Blog3">
+          <div class="card-body">
+            <h6 class="card-title">Designing delightful products</h6>
+            <p class="card-text small text-muted">Design principles that matter.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="container py-5">
+    <h4 class="mb-3">Reviews from our users</h4>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <div class="p-5 rounded-3" style="background:#fbfbfe; border:1px solid rgba(11,10,40,0.04);">
+          <div class="d-flex align-items-start gap-3">
+            <div>
+              <div style="font-size:1.15rem;">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div>
+              <p class="mb-1">“Intuitive and reliable — it reduced our onboarding time by 40%.”</p>
+              <div class="small text-muted">— Anna P., Product Lead</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="p-5 rounded-3" style="background:#fbfbfe; border:1px solid rgba(11,10,40,0.04);">
+          <div class="d-flex align-items-start gap-3">
+            <div>
+              <div style="font-size:1.15rem;">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div>
+              <p class="mb-1">“Great integrations and lovely support!”</p>
+              <div class="small text-muted">— David R., Freelancer</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Purple CTA + Illustration -->
+  <section class="purple-cta">
+    <div class="container">
+      <div class="eyebrow">FEATURE</div>
+      <h2>Experience the best</h2>
+      <p>Sign up for free demos and we will demonstrate you everything about our product.</p>
+      <button class="btn btn-light btn-lg" data-bs-toggle="modal" data-bs-target="#signupModal">Sign up for free</button>
+    </div>
+  </section>
+
+  <!-- illustration below purple CTA -->
+  <section class="illustration-panel">
+    <div class="container">
+      <div class="illu-window">
+        <!-- stylized dashboard mockup (keeps visual look from screenshot) -->
+        <div style="display:flex; gap:18px; align-items:flex-start; flex-wrap:wrap;">
+          <div style="width:14%; background: linear-gradient(180deg,#e6f3ef,#f6fbfa); border-radius:8px; padding:10px; height:240px;"></div>
+          <div style="flex:1;">
+            <div style="display:flex; gap:12px; margin-bottom:12px;">
+              <div style="width:32%; height:16px; background:#eef3ff; border-radius:6px"></div>
+              <div style="width:28%; height:16px; background:#fff0ea; border-radius:6px"></div>
+            </div>
+
+            <div style="display:flex; gap:12px;">
+              <div style="flex:1; height:170px; background: linear-gradient(180deg,#fff7f3,#fff); border-radius:8px; padding:10px;">
+                <div style="height:36px; background:#fff0ea; width:70%; border-radius:6px;"></div>
+                <div style="height:8px; width:90%; background:#f6f6fb; border-radius:6px; margin-top:8px;"></div>
+              </div>
+              <div style="flex:1; height:170px; background: linear-gradient(180deg,#f3f7ff,#fff); border-radius:8px; padding:10px;">
+                <div style="height:36px; background:#eef3ff; width:90%; border-radius:6px;"></div>
+                <div style="height:8px; width:80%; background:#f6f6fb; border-radius:6px; margin-top:8px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Connect Apps -->
+  <section id="integrations" class="container connect-section">
+    <div class="connect-left">
+      <h4>Connect the apps that you use everyday</h4>
+      <p class="text-muted">Discover how you can integrate our tools with your current workflow and sync data across platforms.</p>
+      <div class="mt-3">
+        <button class="btn btn-primary-solid" id="connectToolsBtn">Connect your tools</button>
+      </div>
+    </div>
+
+    <div class="connect-right">
+      <div class="integration-grid" aria-hidden="false">
+        <!-- Using common logos from simple-icons CDN -->
+        <div class="integr-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/slack.svg" alt="Slack" /></div>
+        <div class="integr-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/zoom.svg" alt="Zoom" /></div>
+        <div class="integr-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/github.svg" alt="GitHub" /></div>
+        <div class="integr-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/google.svg" alt="Google" /></div>
+        <div class="integr-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/trello.svg" alt="Trello" /></div>
+        <div class="integr-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/asana.svg" alt="Asana" /></div>
+        <div class="integr-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/dropbox.svg" alt="Dropbox" /></div>
+        <div class="integr-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/googleplay.svg" alt="Drive" /></div>
+        <div class="integr-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/figma.svg" alt="Figma" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark CTA strip -->
+  <section class="dark-strip">
+    <div class="container">
+      <h3 style="margin-bottom:.3rem;">Try it for free</h3>
+      <p class="lead mb-3">No credit card required. Start your 14-day free trial now.</p>
+
+      <div class="d-flex justify-content-center gap-3">
+        <button class="btn btn-solid" data-bs-toggle="modal" data-bs-target="#signupModal">Try it now</button>
+        <button class="btn btn-outline" onclick="openContact()">Contact Sales</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="footer-brand">Entesk</div>
+          <div class="small text-muted mt-2">Tools to run and grow your business. Make work simpler and clearer.</div>
+        </div>
+
+        <div class="col-md-2 footer-links">
+          <h6 class="mb-2">Company</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Product</a></li>
+            <li><a href="#">About</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2 footer-links">
+          <h6 class="mb-2">Social</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2 footer-links">
+          <h6 class="mb-2">Integrations</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#">Slack</a></li>
+            <li><a href="#">Zoom</a></li>
+            <li><a href="#">Google</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 footer-links">
+          <h6 class="mb-2">Legal</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="text-center mt-4 small text-muted">© 2025 Entesk. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Signup Modal -->
+  <div class="modal fade" id="signupModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4">
+        <div class="modal-header border-bottom-0">
+          <h5 class="modal-title">Start a free trial</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="small text-muted">No credit card required. Try all premium features for 14 days.</p>
+          <form id="signupForm">
+            <div class="mb-3">
+              <label class="form-label small">Full name</label>
+              <input class="form-control" required placeholder="Jane Doe" />
+            </div>
+            <div class="mb-3">
+              <label class="form-label small">Work email</label>
+              <input type="email" class="form-control" required placeholder="you@company.com" />
+            </div>
+            <div class="mb-3">
+              <label class="form-label small">Company (optional)</label>
+              <input class="form-control" placeholder="Acme Inc." />
+            </div>
+            <div class="d-flex justify-content-end">
+              <button type="submit" class="btn btn-primary-solid">Start trial</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS + small custom script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // small script for demo UI behaviors
+    document.getElementById('connectToolsBtn').addEventListener('click', function(){
+      // demo reaction — open signup modal as "connect" step for demo
+      var modal = new bootstrap.Modal(document.getElementById('signupModal'));
+      modal.show();
+    });
+
+    function openContact(){
+      alert('Contact sales: sales@entesk.example (demo)'); // simple demo; replace with real flow
+    }
+
+    // fake submit behavior:
+    document.getElementById('signupForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      var modal = bootstrap.Modal.getInstance(document.getElementById('signupModal'));
+      modal.hide();
+      // simple success feedback
+      setTimeout(function(){
+        alert('Thanks — check your email for the trial link (demo).');
+      }, 250);
+    });
+  </script>
+</body>
+</html>
